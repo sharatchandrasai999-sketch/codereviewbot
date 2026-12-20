@@ -1,5 +1,7 @@
 # codereviewbot
 
+[![CI](https://github.com/sharatchandrasai999-sketch/codereviewbot/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/codereviewbot/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/codereviewbot)
+
 A small rule-based PR review helper. Give it a unified diff and it flags
 things a reviewer would want to look at — no LLM, no API keys, no network.
 
